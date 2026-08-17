@@ -4,6 +4,7 @@ dist/
 .ruff_cache/
 src-tauri/target/
 src-tauri/target-staged/
+src-tauri/gen/
 .env
 .env.*
 !.env.example
