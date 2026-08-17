@@ -1,0 +1,9 @@
+node_modules/
+dist/
+*.tsbuildinfo
+.ruff_cache/
+src-tauri/target/
+src-tauri/target-staged/
+.env
+.env.*
+!.env.example

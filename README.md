@@ -36,7 +36,7 @@ Windows Terminal and WezTerm are not embedded as child windows. Cielarvis uses t
 ## Development
 
 ```powershell
-cd apps/cielarvis
+cd ~/cielarvis
 npm install
 npm test
 npm run build
